@@ -2,7 +2,6 @@
 window.onload = async function () {
 
     async function fetchWeatherDataByCity(city) {
-        const API_KEY = 'YOUR_API_KEY';
         const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&units=metric&appid=${API_KEY}`;
 
         try {
@@ -19,7 +18,6 @@ window.onload = async function () {
     }
 
     async function fetchWeatherDataByCoord(lon, lat) {
-        const API_KEY = 'YOUR_API_KEY';
         const url = `https://api.openweathermap.org/data/2.5/weather?units=metric&lat=${lat}&lon=${lon}&appid=${API_KEY}`;
 
         try {

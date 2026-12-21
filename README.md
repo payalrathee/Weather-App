@@ -20,6 +20,16 @@ To use the Weather App, follow these steps:
 3. Enter the name of the city or location you want to check the weather for.
 4. Press the "Search" button to view the current weather forecast.
 
+## API key
+
+The app needs a free API key from [OpenWeather](https://openweathermap.org/api).
+
+1. Copy `config.example.js` to `config.js`.
+2. Put your key in `config.js` (this file is git-ignored, so it is never committed).
+3. Open `index.html`.
+
+Note: this is a browser-only app, so the key is still visible to anyone using your running copy. Use a free-tier key.
+
 ## Technologies Used
 
 - HTML
